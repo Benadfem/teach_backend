@@ -1,0 +1,1 @@
+print("This is the first code after the git repo is cloned\nI think i should be excited with this💪🤣")
