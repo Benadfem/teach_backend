@@ -1,5 +1,6 @@
-print("Lets give some information about myself and the course i am taking\n") # this prints an information to the screen 
-# Let's create two variable name and course that holds String datatype
-name  = "Emmanuel"
-course =  "fastapi"
-print("My name is " + name + " I will be taking " + course + " course " ) #this displays the output of the program
+# let's perform some arithmetical tasks
+print("this will perform basic ADDITION ")
+a = 45 
+b = 60 
+add_together = a + b #this will create a variable to hold the answer to the addition 
+print("The answer to the addtion is:" ,  add_together)
