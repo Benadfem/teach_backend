@@ -1,9 +1,9 @@
-# let's perform some arithmetical tasks
-print("this will perform basic ADDITION ")
-
-#converted a string input() to integer
-a = int(input("Supply the value of a: ") ) 
-b = int(input("What's the value of b?: ")) 
-
-add_together = a + b #this will create a variable to hold the answer to the addition 
-print("The answer to the addtion is:" ,  add_together)
+"""
+A Program that calcuates the area of a rectangle
+this will be done using the interative mode of programming 
+Using this formular lenght * breadth 
+"""
+length = int(input("Enter the length of the rectangle: "))
+breadth = int(input("Enter the breadth of the rectangle: "))
+area = length * breadth
+print("The area of the rectangle is:", area )
